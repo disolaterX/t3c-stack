@@ -15,7 +15,7 @@ subscriptions.
 |---|---|---|
 | `builder` | Writes code and plans | Latest Claude Opus |
 | `panel` | Independent attempts and reviews; one seat per vendor | Latest Claude Opus, latest GPT Sol, latest Gemini Neon |
-| `judge` | Compares panel output and decides | Latest Claude Fable |
+| `judge` | Compares panel output and decides | Latest Claude Opus |
 | `scout` | Bulk reading, searching, mechanical edits | A fast, cheap model such as DeepSeek Flash on OpenCode |
 
 The user's own instructions win. If their CLAUDE.md or AGENTS.md names a
