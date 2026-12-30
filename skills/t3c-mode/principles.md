@@ -12,7 +12,9 @@ win. Otherwise, when two pull apart, the earlier one wins.
    session: a reproduction that now passes, checks that ran, a screen you
    looked at. A compile is not runtime proof.
 3. **Explain the number.** Every number you report comes with how you got
-   it and how to get it again.
+   it, what the query leaves out, and how to get it again. A zero or "none"
+   also needs proof the query can match: run it once on a case you know
+   exists.
 4. **Fix the root cause.** Find why it broke before you change anything.
    Fix the case that happened, not every case that could.
 
